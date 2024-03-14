@@ -544,7 +544,7 @@ void MainFrame::set_custom_props() {
 
   m_PlayDev = 0;
   m_RecordDev = 0;
-  m_SamplingFreq = 44100;
+  m_SamplingFreq = 48000;
 
   sweep_div = wxAtoi(choice_osc_swp->GetString(choice_osc_swp->GetSelection()));
   setoscbuf();
